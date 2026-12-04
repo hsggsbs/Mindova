@@ -1,0 +1,588 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Discover practical study tips to improve focus, manage time, and build better learning habits.">
+
+    <title>Study Tips | Mindova</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+    <script src="js/tips.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">M</span>
+                <span>mindova</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li>
+                    <a href="index.html" class="nav-link"
+                        data-en="Home" data-ar="الرئيسية">Home</a>
+                </li>
+
+                <li>
+                    <a href="planner.html" class="nav-link"
+                        data-en="Study Planner" data-ar="منظم المذاكرة">
+                        Study Planner
+                    </a>
+                </li>
+
+                <li>
+                    <a href="tips.html" class="nav-link active"
+                        data-en="Study Tips" data-ar="نصائح دراسية">
+                        Study Tips
+                    </a>
+                </li>
+
+                <li>
+                    <a href="tools.html" class="nav-link"
+                        data-en="Study Tools" data-ar="أدوات الدراسة">
+                        Study Tools
+                    </a>
+                </li>
+
+                <li>
+                    <a href="feedback.html" class="nav-link"
+                        data-en="Feedback" data-ar="شاركنا رأيك">
+                        Feedback
+                    </a>
+                </li>
+
+            </ul>
+
+            <button class="language-toggle" id="languageToggle"
+                type="button">
+                العربية
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <main class="tips-page container">
+
+        <!-- ================= PAGE INTRO ================= -->
+
+        <section class="tips-hero">
+
+            <span class="section-label"
+                data-en="LEARN BETTER EVERY DAY"
+                data-ar="تعلم بشكل أفضل كل يوم">
+                LEARN BETTER EVERY DAY
+            </span>
+
+            <h1 data-en="Study smarter with the right habits."
+                data-ar="ذاكر بذكاء باستخدام العادات الصحيحة.">
+                Study smarter with the right habits.
+            </h1>
+
+            <p data-en="Explore practical study tips and simple techniques to improve your focus, productivity, and learning experience."
+                data-ar="اكتشف نصائح دراسية وطرقًا بسيطة لتحسين تركيزك وإنتاجيتك وتجربتك التعليمية.">
+                Explore practical study tips and simple techniques
+                to improve your focus, productivity, and learning experience.
+            </p>
+
+        </section>
+
+
+        <!-- ================= SEARCH ================= -->
+
+        <section class="tips-search-section">
+
+            <label for="tipsSearch"
+                data-en="Find the advice you need"
+                data-ar="ابحث عن النصيحة التي تحتاجها">
+                Find the advice you need
+            </label>
+
+            <div class="tips-search-box">
+
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="search"
+                    id="tipsSearch"
+                    placeholder="Search study tips..."
+                    data-placeholder-en="Search study tips..."
+                    data-placeholder-ar="ابحث عن نصيحة دراسية..."
+                    aria-label="Search study tips"
+                >
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CATEGORY FILTERS ================= -->
+
+        <section class="tips-library">
+
+            <div class="tips-section-heading">
+
+                <div>
+                    <span class="section-label"
+                        data-en="EXPLORE OUR LIBRARY"
+                        data-ar="اكتشف مكتبتنا">
+                        EXPLORE OUR LIBRARY
+                    </span>
+
+                    <h2 data-en="Study tips & techniques"
+                        data-ar="نصائح وأساليب المذاكرة">
+                        Study tips & techniques
+                    </h2>
+                </div>
+
+                <span class="tips-total" id="tipsTotal">
+                    6 tips
+                </span>
+
+            </div>
+
+
+            <div class="tips-filters">
+
+                <button class="tips-filter-btn active"
+                    type="button" data-category="all"
+                    data-en="All Tips" data-ar="كل النصائح">
+                    All Tips
+                </button>
+
+                <button class="tips-filter-btn"
+                    type="button" data-category="focus"
+                    data-en="Focus" data-ar="التركيز">
+                    Focus
+                </button>
+
+                <button class="tips-filter-btn"
+                    type="button" data-category="time"
+                    data-en="Time Management" data-ar="إدارة الوقت">
+                    Time Management
+                </button>
+
+                <button class="tips-filter-btn"
+                    type="button" data-category="memory"
+                    data-en="Memory" data-ar="تقوية الذاكرة">
+                    Memory
+                </button>
+
+                <button class="tips-filter-btn"
+                    type="button" data-category="wellbeing"
+                    data-en="Wellbeing" data-ar="الصحة والراحة">
+                    Wellbeing
+                </button>
+
+            </div>
+
+
+            <!-- ================= TIPS CARDS ================= -->
+
+            <div class="tips-grid" id="tipsGrid">
+
+
+                <!-- TIP 1 -->
+
+                <article class="tip-card"
+                    data-category="focus"
+                    data-search-en="pomodoro technique focus concentration breaks study session"
+                    data-search-ar="تقنية بومودورو التركيز الانتباه الراحة جلسة المذاكرة">
+
+                    <div class="tip-card-top">
+
+                        <div class="tip-icon focus-tip-icon">◷</div>
+
+                        <span class="tip-category"
+                            data-en="Focus"
+                            data-ar="التركيز">
+                            Focus
+                        </span>
+
+                    </div>
+
+                    <span class="tip-number"
+                        data-en="TIP 01"
+                        data-ar="نصيحة 01">
+                        TIP 01
+                    </span>
+
+                    <h3 data-en="Try the Pomodoro Technique"
+                        data-ar="جرب تقنية بومودورو">
+                        Try the Pomodoro Technique
+                    </h3>
+
+                    <p data-en="Study for 25 minutes, then take a 5-minute break. Repeat the cycle to maintain focus without feeling overwhelmed."
+                        data-ar="ذاكر لمدة 25 دقيقة، ثم خذ استراحة لمدة 5 دقائق. كرر الدورة للحفاظ على تركيزك دون الشعور بالإرهاق.">
+                        Study for 25 minutes, then take a 5-minute break.
+                        Repeat the cycle to maintain focus without feeling overwhelmed.
+                    </p>
+
+                    <span class="tip-read-time"
+                        data-en="2 min read"
+                        data-ar="دقيقتان للقراءة">
+                        2 min read
+                    </span>
+
+                </article>
+
+
+                <!-- TIP 2 -->
+
+                <article class="tip-card"
+                    data-category="time"
+                    data-search-en="daily planning priorities schedule study organization time management"
+                    data-search-ar="التخطيط اليومي الأولويات الجدول تنظيم الدراسة إدارة الوقت">
+
+                    <div class="tip-card-top">
+
+                        <div class="tip-icon time-tip-icon">▤</div>
+
+                        <span class="tip-category"
+                            data-en="Time Management"
+                            data-ar="إدارة الوقت">
+                            Time Management
+                        </span>
+
+                    </div>
+
+                    <span class="tip-number"
+                        data-en="TIP 02"
+                        data-ar="نصيحة 02">
+                        TIP 02
+                    </span>
+
+                    <h3 data-en="Plan Your Day the Night Before"
+                        data-ar="خطط ليومك في الليلة السابقة">
+                        Plan Your Day the Night Before
+                    </h3>
+
+                    <p data-en="Write down the tasks you need to complete tomorrow. Decide which tasks are most important and start with your priorities."
+                        data-ar="اكتب المهام التي تريد إنجازها غدًا. حدد المهام الأكثر أهمية وابدأ بأولوياتك.">
+                        Write down the tasks you need to complete tomorrow.
+                        Decide which tasks are most important and start with your priorities.
+                    </p>
+
+                    <span class="tip-read-time"
+                        data-en="2 min read"
+                        data-ar="دقيقتان للقراءة">
+                        2 min read
+                    </span>
+
+                </article>
+
+
+                <!-- TIP 3 -->
+
+                <article class="tip-card"
+                    data-category="memory"
+                    data-search-en="active recall memory remembering self testing questions learning"
+                    data-search-ar="الاسترجاع النشط الذاكرة التذكر الاختبار الذاتي الأسئلة التعلم">
+
+                    <div class="tip-card-top">
+
+                        <div class="tip-icon memory-tip-icon">✧</div>
+
+                        <span class="tip-category"
+                            data-en="Memory"
+                            data-ar="الذاكرة">
+                            Memory
+                        </span>
+
+                    </div>
+
+                    <span class="tip-number"
+                        data-en="TIP 03"
+                        data-ar="نصيحة 03">
+                        TIP 03
+                    </span>
+
+                    <h3 data-en="Use Active Recall"
+                        data-ar="استخدم الاسترجاع النشط">
+                        Use Active Recall
+                    </h3>
+
+                    <p data-en="After studying a topic, close your notes and try to remember the key ideas. Test yourself instead of only rereading the information."
+                        data-ar="بعد دراسة موضوع، أغلق ملاحظاتك وحاول تذكر الأفكار الأساسية. اختبر نفسك بدلًا من إعادة قراءة المعلومات فقط.">
+                        After studying a topic, close your notes and
+                        try to remember the key ideas. Test yourself instead
+                        of only rereading the information.
+                    </p>
+
+                    <span class="tip-read-time"
+                        data-en="3 min read"
+                        data-ar="3 دقائق للقراءة">
+                        3 min read
+                    </span>
+
+                </article>
+
+
+                <!-- TIP 4 -->
+
+                <article class="tip-card"
+                    data-category="focus"
+                    data-search-en="distractions phone notifications concentration quiet environment focus study"
+                    data-search-ar="المشتتات الهاتف الإشعارات التركيز بيئة هادئة المذاكرة">
+
+                    <div class="tip-card-top">
+
+                        <div class="tip-icon focus-tip-icon">◎</div>
+
+                        <span class="tip-category"
+                            data-en="Focus"
+                            data-ar="التركيز">
+                            Focus
+                        </span>
+
+                    </div>
+
+                    <span class="tip-number"
+                        data-en="TIP 04"
+                        data-ar="نصيحة 04">
+                        TIP 04
+                    </span>
+
+                    <h3 data-en="Create a Distraction-Free Space"
+                        data-ar="جهز مكانًا خاليًا من المشتتات">
+                        Create a Distraction-Free Space
+                    </h3>
+
+                    <p data-en="Put your phone away, turn off unnecessary notifications, and keep your desk organized. A quiet environment can help you focus better."
+                        data-ar="أبعد هاتفك، وأوقف الإشعارات غير الضرورية، وحافظ على ترتيب مكتبك. البيئة الهادئة تساعدك على التركيز بشكل أفضل.">
+                        Put your phone away, turn off unnecessary notifications,
+                        and keep your desk organized. A quiet environment
+                        can help you focus better.
+                    </p>
+
+                    <span class="tip-read-time"
+                        data-en="2 min read"
+                        data-ar="دقيقتان للقراءة">
+                        2 min read
+                    </span>
+
+                </article>
+
+
+                <!-- TIP 5 -->
+
+                <article class="tip-card"
+                    data-category="memory"
+                    data-search-en="spaced repetition memory revision review learning retention study"
+                    data-search-ar="التكرار المتباعد الذاكرة المراجعة التعلم الاحتفاظ بالمعلومات">
+
+                    <div class="tip-card-top">
+
+                        <div class="tip-icon memory-tip-icon">↻</div>
+
+                        <span class="tip-category"
+                            data-en="Memory"
+                            data-ar="الذاكرة">
+                            Memory
+                        </span>
+
+                    </div>
+
+                    <span class="tip-number"
+                        data-en="TIP 05"
+                        data-ar="نصيحة 05">
+                        TIP 05
+                    </span>
+
+                    <h3 data-en="Review Using Spaced Repetition"
+                        data-ar="راجع باستخدام التكرار المتباعد">
+                        Review Using Spaced Repetition
+                    </h3>
+
+                    <p data-en="Review information at gradually increasing intervals. Revisiting what you learned over several days can help strengthen long-term memory."
+                        data-ar="راجع المعلومات على فترات زمنية متباعدة تدريجيًا. العودة إلى ما تعلمته خلال عدة أيام تساعد على تقوية الذاكرة طويلة المدى.">
+                        Review information at gradually increasing intervals.
+                        Revisiting what you learned over several days
+                        can help strengthen long-term memory.
+                    </p>
+
+                    <span class="tip-read-time"
+                        data-en="3 min read"
+                        data-ar="3 دقائق للقراءة">
+                        3 min read
+                    </span>
+
+                </article>
+
+
+                <!-- TIP 6 -->
+
+                <article class="tip-card"
+                    data-category="wellbeing"
+                    data-search-en="sleep breaks hydration rest health student energy study wellbeing"
+                    data-search-ar="النوم الراحة الاستراحات شرب الماء الصحة الطاقة المذاكرة">
+
+                    <div class="tip-card-top">
+
+                        <div class="tip-icon wellbeing-tip-icon">♡</div>
+
+                        <span class="tip-category"
+                            data-en="Wellbeing"
+                            data-ar="الصحة والراحة">
+                            Wellbeing
+                        </span>
+
+                    </div>
+
+                    <span class="tip-number"
+                        data-en="TIP 06"
+                        data-ar="نصيحة 06">
+                        TIP 06
+                    </span>
+
+                    <h3 data-en="Take Care of Your Energy"
+                        data-ar="اهتم بطاقتك وصحتك">
+                        Take Care of Your Energy
+                    </h3>
+
+                    <p data-en="Take regular breaks, drink enough water, and get sufficient sleep. Studying effectively also means giving your mind time to rest."
+                        data-ar="خذ استراحات منتظمة، واشرب كمية كافية من الماء، واحصل على نوم مناسب. المذاكرة الفعالة تعني أيضًا منح عقلك وقتًا للراحة.">
+                        Take regular breaks, drink enough water,
+                        and get sufficient sleep. Studying effectively
+                        also means giving your mind time to rest.
+                    </p>
+
+                    <span class="tip-read-time"
+                        data-en="2 min read"
+                        data-ar="دقيقتان للقراءة">
+                        2 min read
+                    </span>
+
+                </article>
+
+
+            </div>
+
+
+            <!-- NO RESULTS -->
+
+            <div class="tips-empty" id="tipsEmptyState" hidden>
+
+                <div class="empty-icon">⌕</div>
+
+                <h3 data-en="No tips found"
+                    data-ar="لم نعثر على نصائح">
+                    No tips found
+                </h3>
+
+                <p data-en="Try another keyword or choose a different category."
+                    data-ar="جرب كلمة بحث أخرى أو اختر تصنيفًا مختلفًا.">
+                    Try another keyword or choose a different category.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= BOTTOM CTA ================= -->
+
+        <section class="tips-cta">
+
+            <div>
+                <span class="section-label"
+                    data-en="READY TO PUT THESE TIPS INTO ACTION?"
+                    data-ar="مستعد لتطبيق هذه النصائح؟">
+                    READY TO PUT THESE TIPS INTO ACTION?
+                </span>
+
+                <h2 data-en="Turn good habits into daily progress."
+                    data-ar="حوّل العادات الجيدة إلى إنجاز يومي.">
+                    Turn good habits into daily progress.
+                </h2>
+
+                <p data-en="Create your study plan and start applying what you learned."
+                    data-ar="أنشئ خطة مذاكرتك وابدأ في تطبيق ما تعلمته.">
+                    Create your study plan and start applying what you learned.
+                </p>
+
+                <a href="planner.html" class="btn btn-primary"
+                    data-en="Go to Study Planner"
+                    data-ar="انتقل إلى منظم المذاكرة">
+                    Go to Study Planner
+                </a>
+
+            </div>
+
+            <div class="tips-cta-decoration">✦</div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo footer-logo">
+                <span class="logo-icon">M</span>
+                <span>mindova</span>
+            </a>
+
+            <p data-en="Helping students build better study habits."
+                data-ar="نساعد الطلاب على بناء عادات دراسية أفضل.">
+                Helping students build better study habits.
+            </p>
+
+            <div class="footer-bottom">
+
+                <span>
+                    © <span id="currentYear"></span> Mindova.
+                    <span data-en="All rights reserved."
+                        data-ar="جميع الحقوق محفوظة.">
+                        All rights reserved.
+                    </span>
+                </span>
+
+                <a href="feedback.html"
+                    data-en="Share your feedback"
+                    data-ar="شاركنا رأيك">
+                    Share your feedback
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

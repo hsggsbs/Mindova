@@ -1,0 +1,502 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Use Mindova study tools to manage your focus sessions and breaks.">
+
+    <title>Study Tools | Mindova</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+    <script src="js/tools.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">M</span>
+                <span>mindova</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li>
+                    <a href="index.html" class="nav-link"
+                        data-en="Home" data-ar="الرئيسية">Home</a>
+                </li>
+
+                <li>
+                    <a href="planner.html" class="nav-link"
+                        data-en="Study Planner" data-ar="منظم المذاكرة">
+                        Study Planner
+                    </a>
+                </li>
+
+                <li>
+                    <a href="tips.html" class="nav-link"
+                        data-en="Study Tips" data-ar="نصائح دراسية">
+                        Study Tips
+                    </a>
+                </li>
+
+                <li>
+                    <a href="tools.html" class="nav-link active"
+                        data-en="Study Tools" data-ar="أدوات الدراسة">
+                        Study Tools
+                    </a>
+                </li>
+
+                <li>
+                    <a href="feedback.html" class="nav-link"
+                        data-en="Feedback" data-ar="شاركنا رأيك">
+                        Feedback
+                    </a>
+                </li>
+
+            </ul>
+
+            <button class="language-toggle" id="languageToggle"
+                type="button">
+                العربية
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <main class="tools-page container">
+
+        <!-- ================= PAGE INTRO ================= -->
+
+        <section class="tools-hero">
+
+            <span class="section-label"
+                data-en="MAKE EVERY MINUTE COUNT"
+                data-ar="استفد من كل دقيقة">
+                MAKE EVERY MINUTE COUNT
+            </span>
+
+            <h1 data-en="Focus better. Achieve more."
+                data-ar="ركز بشكل أفضل. أنجز المزيد.">
+                Focus better. Achieve more.
+            </h1>
+
+            <p data-en="Use simple study tools to manage your time, stay focused, and build productive study habits."
+                data-ar="استخدم أدوات بسيطة لتنظيم وقتك، والحفاظ على تركيزك، وبناء عادات دراسية منتجة.">
+                Use simple study tools to manage your time, stay focused,
+                and build productive study habits.
+            </p>
+
+        </section>
+
+
+        <!-- ================= POMODORO TIMER ================= -->
+
+        <section class="timer-section">
+
+            <div class="timer-card">
+
+                <div class="timer-heading">
+
+                    <div>
+                        <span class="section-label"
+                            data-en="YOUR FOCUS SESSION"
+                            data-ar="جلسة التركيز الخاصة بك">
+                            YOUR FOCUS SESSION
+                        </span>
+
+                        <h2 data-en="Pomodoro Timer"
+                            data-ar="مؤقت بومودورو">
+                            Pomodoro Timer
+                        </h2>
+                    </div>
+
+                    <span class="timer-heading-icon">◷</span>
+
+                </div>
+
+
+                <!-- TIMER MODE -->
+
+                <div class="timer-modes">
+
+                    <button class="timer-mode-btn active"
+                        type="button"
+                        data-mode="focus"
+                        aria-pressed="true"
+                        data-en="Focus"
+                        data-ar="تركيز">
+                        Focus
+                    </button>
+
+                    <button class="timer-mode-btn"
+                        type="button"
+                        data-mode="break"
+                        aria-pressed="false"
+                        data-en="Short Break"
+                        data-ar="استراحة قصيرة">
+                        Short Break
+                    </button>
+
+                </div>
+
+
+                <!-- TIMER DISPLAY -->
+
+                <div class="timer-ring" id="timerRing">
+
+                    <div class="timer-ring-inner">
+
+                        <span class="timer-status" id="timerStatus">
+                            Focus Time
+                        </span>
+
+                        <div class="timer-display"
+                            id="timerDisplay"
+                            role="timer"
+                            aria-live="off">
+                            25:00
+                        </div>
+
+                        <span class="timer-subtitle"
+                            id="timerSubtitle"
+                            data-en="Time to concentrate"
+                            data-ar="حان وقت التركيز">
+                            Time to concentrate
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TIMER CONTROLS -->
+
+                <div class="timer-controls">
+
+                    <button class="btn btn-primary timer-start-btn"
+                        type="button" id="startTimer">
+
+                        <span id="startButtonText"
+                            data-en="Start"
+                            data-ar="ابدأ">
+                            Start
+                        </span>
+
+                    </button>
+
+                    <button class="btn timer-pause-btn"
+                        type="button" id="pauseTimer" disabled
+                        data-en="Pause"
+                        data-ar="إيقاف مؤقت">
+                        Pause
+                    </button>
+
+                    <button class="timer-reset-btn"
+                        type="button" id="resetTimer"
+                        aria-label="Reset timer"
+                        title="Reset timer">
+                        ↻
+                    </button>
+
+                </div>
+
+
+                <!-- TIMER MESSAGE -->
+
+                <p class="timer-message" id="timerMessage"
+                    role="status" aria-live="polite">
+                    Ready when you are. Start your focus session!
+                </p>
+
+            </div>
+
+
+            <!-- SESSION INFORMATION -->
+
+            <aside class="session-card">
+
+                <div class="session-info-header">
+
+                    <div class="session-info-icon">✦</div>
+
+                    <div>
+                        <h3 data-en="Your Study Sessions"
+                            data-ar="جلسات مذاكرتك">
+                            Your Study Sessions
+                        </h3>
+
+                        <p data-en="Small steps lead to big progress."
+                            data-ar="الخطوات الصغيرة تصنع تقدمًا كبيرًا.">
+                            Small steps lead to big progress.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="session-counter">
+
+                    <span data-en="Completed focus sessions"
+                        data-ar="جلسات التركيز المكتملة">
+                        Completed focus sessions
+                    </span>
+
+                    <strong id="completedSessions">0</strong>
+
+                </div>
+
+
+                <div class="session-divider"></div>
+
+
+                <h3 class="session-guide-title"
+                    data-en="How it works"
+                    data-ar="كيف تعمل؟">
+                    How it works
+                </h3>
+
+
+                <div class="guide-step">
+
+                    <span class="guide-number">01</span>
+
+                    <div>
+                        <strong data-en="Focus for 25 minutes"
+                            data-ar="ركز لمدة 25 دقيقة">
+                            Focus for 25 minutes
+                        </strong>
+
+                        <p data-en="Choose one task and give it your full attention."
+                            data-ar="اختر مهمة واحدة وامنحها كامل تركيزك.">
+                            Choose one task and give it your full attention.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="guide-step">
+
+                    <span class="guide-number">02</span>
+
+                    <div>
+                        <strong data-en="Take a 5-minute break"
+                            data-ar="خذ استراحة لمدة 5 دقائق">
+                            Take a 5-minute break
+                        </strong>
+
+                        <p data-en="Relax your mind before the next session."
+                            data-ar="أرح عقلك قبل بدء الجلسة التالية.">
+                            Relax your mind before the next session.
+                        </p>
+                    </div>
+
+                </div>
+
+
+                <div class="guide-step">
+
+                    <span class="guide-number">03</span>
+
+                    <div>
+                        <strong data-en="Repeat and make progress"
+                            data-ar="كرر وحقق المزيد من التقدم">
+                            Repeat and make progress
+                        </strong>
+
+                        <p data-en="Complete more sessions and track your achievements."
+                            data-ar="أكمل المزيد من الجلسات وتابع إنجازاتك.">
+                            Complete more sessions and track your achievements.
+                        </p>
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </section>
+
+
+        <!-- ================= STUDY REMINDERS ================= -->
+
+        <section class="study-reminders">
+
+            <div class="section-heading">
+
+                <span class="section-label"
+                    data-en="A FEW FRIENDLY REMINDERS"
+                    data-ar="بعض التذكيرات البسيطة">
+                    A FEW FRIENDLY REMINDERS
+                </span>
+
+                <h2 data-en="Make your study time count."
+                    data-ar="اجعل وقت مذاكرتك أكثر فاعلية.">
+                    Make your study time count.
+                </h2>
+
+                <p data-en="A productive study session is not just about time. It's also about how you use it."
+                    data-ar="جلسة المذاكرة المنتجة لا تعتمد على الوقت فقط، بل على كيفية استغلاله أيضًا.">
+                    A productive study session is not just about time.
+                    It's also about how you use it.
+                </p>
+
+            </div>
+
+
+            <div class="reminders-grid">
+
+                <article class="reminder-card">
+
+                    <span class="reminder-icon">📵</span>
+
+                    <h3 data-en="Avoid distractions"
+                        data-ar="ابتعد عن المشتتات">
+                        Avoid distractions
+                    </h3>
+
+                    <p data-en="Keep your phone away during focus sessions."
+                        data-ar="أبعد هاتفك أثناء جلسات التركيز.">
+                        Keep your phone away during focus sessions.
+                    </p>
+
+                </article>
+
+
+                <article class="reminder-card">
+
+                    <span class="reminder-icon">💧</span>
+
+                    <h3 data-en="Stay hydrated"
+                        data-ar="حافظ على شرب الماء">
+                        Stay hydrated
+                    </h3>
+
+                    <p data-en="Keep water nearby and take care of yourself."
+                        data-ar="احتفظ بالماء بجانبك واهتم بصحتك.">
+                        Keep water nearby and take care of yourself.
+                    </p>
+
+                </article>
+
+
+                <article class="reminder-card">
+
+                    <span class="reminder-icon">🎯</span>
+
+                    <h3 data-en="Set one clear goal"
+                        data-ar="حدد هدفًا واضحًا">
+                        Set one clear goal
+                    </h3>
+
+                    <p data-en="Know what you want to finish before starting."
+                        data-ar="حدد ما تريد إنجازه قبل أن تبدأ.">
+                        Know what you want to finish before starting.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CTA ================= -->
+
+        <section class="tools-cta">
+
+            <span class="section-label"
+                data-en="KEEP YOUR MOMENTUM"
+                data-ar="حافظ على تقدمك">
+                KEEP YOUR MOMENTUM
+            </span>
+
+            <h2 data-en="Ready for your next study session?"
+                data-ar="هل أنت مستعد لجلسة المذاكرة القادمة؟">
+                Ready for your next study session?
+            </h2>
+
+            <p data-en="Plan your next task and turn your focus into real progress."
+                data-ar="خطط لمهمتك القادمة وحوّل تركيزك إلى إنجاز حقيقي.">
+                Plan your next task and turn your focus into real progress.
+            </p>
+
+            <a href="planner.html" class="btn btn-primary"
+                data-en="Go to Study Planner"
+                data-ar="انتقل إلى منظم المذاكرة">
+                Go to Study Planner
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo footer-logo">
+                <span class="logo-icon">M</span>
+                <span>mindova</span>
+            </a>
+
+            <p data-en="Helping students build better study habits."
+                data-ar="نساعد الطلاب على بناء عادات دراسية أفضل.">
+                Helping students build better study habits.
+            </p>
+
+            <div class="footer-bottom">
+
+                <span>
+                    © <span id="currentYear"></span> Mindova.
+                    <span data-en="All rights reserved."
+                        data-ar="جميع الحقوق محفوظة.">
+                        All rights reserved.
+                    </span>
+                </span>
+
+                <a href="feedback.html"
+                    data-en="Share your feedback"
+                    data-ar="شاركنا رأيك">
+                    Share your feedback
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

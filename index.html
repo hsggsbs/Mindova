@@ -1,0 +1,533 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Mindova helps students organize their study tasks, stay focused, and track their progress.">
+
+    <title>Mindova | Study Smarter</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">M</span>
+                <span>mindova</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li>
+                    <a href="index.html" class="nav-link active"
+                        data-en="Home" data-ar="الرئيسية">Home</a>
+                </li>
+
+                <li>
+                    <a href="planner.html" class="nav-link"
+                        data-en="Study Planner" data-ar="منظم المذاكرة">
+                        Study Planner
+                    </a>
+                </li>
+
+                <li>
+                    <a href="tips.html" class="nav-link"
+                        data-en="Study Tips" data-ar="نصائح دراسية">
+                        Study Tips
+                    </a>
+                </li>
+
+                <li>
+                    <a href="tools.html" class="nav-link"
+                        data-en="Study Tools" data-ar="أدوات الدراسة">
+                        Study Tools
+                    </a>
+                </li>
+
+                <li>
+                    <a href="feedback.html" class="nav-link"
+                        data-en="Feedback" data-ar="شاركنا رأيك">
+                        Feedback
+                    </a>
+                </li>
+
+            </ul>
+
+            <button class="language-toggle" id="languageToggle"
+                type="button">
+                العربية
+            </button>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- ================= HERO SECTION ================= -->
+
+        <section class="hero container">
+
+            <div class="hero-content">
+
+                <span class="hero-label"
+                    data-en="YOUR STUDY JOURNEY STARTS HERE"
+                    data-ar="رحلتك الدراسية تبدأ من هنا">
+                    YOUR STUDY JOURNEY STARTS HERE
+                </span>
+
+                <h1 data-en="Study smarter, not harder."
+                    data-ar="ذاكر بذكاء، مش بمجهود أكبر.">
+                    Study smarter, not harder.
+                </h1>
+
+                <p class="hero-description"
+                    data-en="Organize your tasks, improve your focus, and make every study session count with Mindova."
+                    data-ar="نظّم مهامك، وحسّن تركيزك، واستفد من كل وقت مذاكرة مع Mindova.">
+                    Organize your tasks, improve your focus, and make every
+                    study session count with Mindova.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="planner.html" class="btn btn-primary"
+                        data-en="Start Organizing"
+                        data-ar="ابدأ تنظيم مذاكرتك">
+                        Start Organizing
+                    </a>
+
+                    <a href="tips.html" class="btn btn-secondary"
+                        data-en="Explore Study Tips"
+                        data-ar="اكتشف نصائح المذاكرة">
+                        Explore Study Tips
+                    </a>
+
+                </div>
+
+                <div class="hero-note">
+                    <span class="note-icon">✦</span>
+                    <span
+                        data-en="Small steps. Better habits. Bigger goals."
+                        data-ar="خطوات صغيرة، عادات أفضل، وأهداف أكبر.">
+                        Small steps. Better habits. Bigger goals.
+                    </span>
+                </div>
+
+            </div>
+
+
+            <!-- HERO DASHBOARD PREVIEW -->
+
+            <div class="hero-visual">
+
+                <div class="dashboard-card">
+
+                    <div class="dashboard-header">
+                        <div>
+                            <span class="dashboard-small"
+                                data-en="YOUR DASHBOARD"
+                                data-ar="لوحة التحكم">
+                                YOUR DASHBOARD
+                            </span>
+
+                            <h3 data-en="Today's Focus"
+                                data-ar="تركيز اليوم">
+                                Today's Focus
+                            </h3>
+                        </div>
+
+                        <span class="dashboard-icon">✦</span>
+                    </div>
+
+
+                    <div class="progress-card">
+
+                        <div class="progress-info">
+                            <span data-en="Daily progress"
+                                data-ar="إنجاز اليوم">
+                                Daily progress
+                            </span>
+
+                            <strong>75%</strong>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="progress-fill"></div>
+                        </div>
+
+                        <p data-en="You're doing great. Keep going!"
+                            data-ar="أنت تحرز تقدمًا رائعًا. استمر!">
+                            You're doing great. Keep going!
+                        </p>
+
+                    </div>
+
+
+                    <div class="tasks-preview">
+
+                        <h4 data-en="Today's tasks"
+                            data-ar="مهام اليوم">
+                            Today's tasks
+                        </h4>
+
+                        <div class="task-item">
+                            <span class="task-check completed">✓</span>
+                            <span class="task-done"
+                                data-en="Read chapter one"
+                                data-ar="قراءة الفصل الأول">
+                                Read chapter one
+                            </span>
+                        </div>
+
+                        <div class="task-item">
+                            <span class="task-check completed">✓</span>
+                            <span class="task-done"
+                                data-en="Review lecture notes"
+                                data-ar="مراجعة المحاضرة">
+                                Review lecture notes
+                            </span>
+                        </div>
+
+                        <div class="task-item">
+                            <span class="task-check"></span>
+                            <span data-en="Practice exercises"
+                                data-ar="حل التدريبات">
+                                Practice exercises
+                            </span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="focus-card">
+
+                        <div class="focus-icon">◷</div>
+
+                        <div>
+                            <strong data-en="Focus time"
+                                data-ar="وقت التركيز">
+                                Focus time
+                            </strong>
+
+                            <p data-en="25 minutes session"
+                                data-ar="جلسة لمدة 25 دقيقة">
+                                25 minutes session
+                            </p>
+                        </div>
+
+                        <span class="focus-arrow">→</span>
+
+                    </div>
+
+                </div>
+
+                <div class="floating-badge">
+                    <span>✦</span>
+                    <span data-en="Stay focused"
+                        data-ar="حافظ على تركيزك">
+                        Stay focused
+                    </span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FEATURES SECTION ================= -->
+
+        <section class="features-section" id="features">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label"
+                        data-en="WHAT MINDOVA OFFERS"
+                        data-ar="ماذا يقدم لك MINDOVA">
+                        WHAT MINDOVA OFFERS
+                    </span>
+
+                    <h2 data-en="Everything you need to study better."
+                        data-ar="كل ما تحتاجه لتذاكر بشكل أفضل.">
+                        Everything you need to study better.
+                    </h2>
+
+                    <p data-en="Simple tools designed to make your study life easier and more organized."
+                        data-ar="أدوات بسيطة تجعل حياتك الدراسية أسهل وأكثر تنظيمًا.">
+                        Simple tools designed to make your study life easier
+                        and more organized.
+                    </p>
+
+                </div>
+
+
+                <div class="features-grid">
+
+                    <!-- FEATURE 1 -->
+
+                    <article class="feature-card">
+
+                        <div class="feature-icon planner-icon">✓</div>
+
+                        <h3 data-en="Study Planner"
+                            data-ar="منظم المذاكرة">
+                            Study Planner
+                        </h3>
+
+                        <p data-en="Organize your daily tasks and keep track of what needs to be done."
+                            data-ar="نظّم مهامك اليومية وتابع ما تحتاج إلى إنجازه.">
+                            Organize your daily tasks and keep track of
+                            what needs to be done.
+                        </p>
+
+                        <a href="planner.html" class="feature-link"
+                            data-en="Explore planner →"
+                            data-ar="اكتشف المنظم ←">
+                            Explore planner →
+                        </a>
+
+                    </article>
+
+
+                    <!-- FEATURE 2 -->
+
+                    <article class="feature-card">
+
+                        <div class="feature-icon tips-icon">✧</div>
+
+                        <h3 data-en="Study Tips"
+                            data-ar="نصائح دراسية">
+                            Study Tips
+                        </h3>
+
+                        <p data-en="Discover helpful study techniques and build better learning habits."
+                            data-ar="اكتشف طرق مذاكرة فعالة وابنِ عادات تعلم أفضل.">
+                            Discover helpful study techniques and build
+                            better learning habits.
+                        </p>
+
+                        <a href="tips.html" class="feature-link"
+                            data-en="Explore tips →"
+                            data-ar="اكتشف النصائح ←">
+                            Explore tips →
+                        </a>
+
+                    </article>
+
+
+                    <!-- FEATURE 3 -->
+
+                    <article class="feature-card">
+
+                        <div class="feature-icon tools-icon">◷</div>
+
+                        <h3 data-en="Study Tools"
+                            data-ar="أدوات الدراسة">
+                            Study Tools
+                        </h3>
+
+                        <p data-en="Use simple tools to stay focused and make your study sessions productive."
+                            data-ar="استخدم أدوات بسيطة لتحافظ على تركيزك وتزيد إنتاجيتك.">
+                            Use simple tools to stay focused and make
+                            your study sessions productive.
+                        </p>
+
+                        <a href="tools.html" class="feature-link"
+                            data-en="Explore tools →"
+                            data-ar="اكتشف الأدوات ←">
+                            Explore tools →
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= HOW IT WORKS ================= -->
+
+        <section class="how-section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-label"
+                        data-en="A SIMPLE WAY TO GET STARTED"
+                        data-ar="طريقة بسيطة للبدء">
+                        A SIMPLE WAY TO GET STARTED
+                    </span>
+
+                    <h2 data-en="Make your study time count."
+                        data-ar="اجعل وقت مذاكرتك أكثر فاعلية.">
+                        Make your study time count.
+                    </h2>
+
+                </div>
+
+
+                <div class="steps-grid">
+
+                    <div class="step-card">
+
+                        <span class="step-number">01</span>
+
+                        <h3 data-en="Plan your day"
+                            data-ar="خطط ليومك">
+                            Plan your day
+                        </h3>
+
+                        <p data-en="Write down your study tasks and decide what matters most."
+                            data-ar="اكتب مهامك الدراسية وحدد أولوياتك.">
+                            Write down your study tasks and decide what
+                            matters most.
+                        </p>
+
+                    </div>
+
+
+                    <div class="step-card">
+
+                        <span class="step-number">02</span>
+
+                        <h3 data-en="Focus on learning"
+                            data-ar="ركز في التعلم">
+                            Focus on learning
+                        </h3>
+
+                        <p data-en="Use the Pomodoro timer to manage your study sessions and breaks."
+                            data-ar="استخدم مؤقت بومودورو لتنظيم جلسات المذاكرة والراحة.">
+                            Use the Pomodoro timer to manage your study
+                            sessions and breaks.
+                        </p>
+
+                    </div>
+
+
+                    <div class="step-card">
+
+                        <span class="step-number">03</span>
+
+                        <h3 data-en="Track your progress"
+                            data-ar="تابع تقدمك">
+                            Track your progress
+                        </h3>
+
+                        <p data-en="Celebrate completed tasks and see how far you've come."
+                            data-ar="احتفل بمهامك المنجزة وشاهد مقدار تقدمك.">
+                            Celebrate completed tasks and see how far
+                            you've come.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CTA SECTION ================= -->
+
+        <section class="cta-section container">
+
+            <div class="cta-content">
+
+                <span class="cta-icon">✦</span>
+
+                <h2 data-en="Ready to make studying easier?"
+                    data-ar="مستعد تخلي مذاكرتك أسهل؟">
+                    Ready to make studying easier?
+                </h2>
+
+                <p data-en="Start with a simple plan and take control of your study journey."
+                    data-ar="ابدأ بخطة بسيطة وتحكم في رحلتك الدراسية.">
+                    Start with a simple plan and take control of your
+                    study journey.
+                </p>
+
+                <a href="planner.html" class="btn btn-light"
+                    data-en="Get Started"
+                    data-ar="ابدأ الآن">
+                    Get Started
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo footer-logo">
+                <span class="logo-icon">M</span>
+                <span>mindova</span>
+            </a>
+
+            <p data-en="Helping students build better study habits."
+                data-ar="نساعد الطلاب على بناء عادات دراسية أفضل.">
+                Helping students build better study habits.
+            </p>
+
+            <div class="footer-bottom">
+
+                <span>
+                    © <span id="currentYear"></span> Mindova.
+                    <span data-en="All rights reserved."
+                        data-ar="جميع الحقوق محفوظة.">
+                        All rights reserved.
+                    </span>
+                </span>
+
+                <a href="feedback.html"
+                    data-en="Share your feedback"
+                    data-ar="شاركنا رأيك">
+                    Share your feedback
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

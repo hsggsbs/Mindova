@@ -1,0 +1,558 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Share your experience and help us improve Mindova.">
+
+    <title>Feedback | Mindova</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+    <script src="js/feedback.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">M</span>
+                <span>mindova</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li>
+                    <a href="index.html" class="nav-link"
+                        data-en="Home" data-ar="الرئيسية">Home</a>
+                </li>
+
+                <li>
+                    <a href="planner.html" class="nav-link"
+                        data-en="Study Planner" data-ar="منظم المذاكرة">
+                        Study Planner
+                    </a>
+                </li>
+
+                <li>
+                    <a href="tips.html" class="nav-link"
+                        data-en="Study Tips" data-ar="نصائح دراسية">
+                        Study Tips
+                    </a>
+                </li>
+
+                <li>
+                    <a href="tools.html" class="nav-link"
+                        data-en="Study Tools" data-ar="أدوات الدراسة">
+                        Study Tools
+                    </a>
+                </li>
+
+                <li>
+                    <a href="feedback.html" class="nav-link active"
+                        data-en="Feedback" data-ar="شاركنا رأيك">
+                        Feedback
+                    </a>
+                </li>
+
+            </ul>
+
+            <button class="language-toggle" id="languageToggle"
+                type="button">
+                العربية
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <main class="feedback-page container">
+
+        <!-- ================= PAGE INTRO ================= -->
+
+        <section class="feedback-hero">
+
+            <div class="feedback-hero-icon">♡</div>
+
+            <span class="section-label"
+                data-en="YOUR VOICE MATTERS"
+                data-ar="رأيك يهمنا">
+                YOUR VOICE MATTERS
+            </span>
+
+            <h1 data-en="Help us make Mindova better."
+                data-ar="ساعدنا نخلي Mindova أفضل.">
+                Help us make Mindova better.
+            </h1>
+
+            <p data-en="Your feedback helps us understand your experience and improve the way students use Mindova."
+                data-ar="رأيك بيساعدنا نفهم تجربتك ونحسّن طريقة استخدام الطلاب لموقع Mindova.">
+                Your feedback helps us understand your experience
+                and improve the way students use Mindova.
+            </p>
+
+        </section>
+
+
+        <!-- ================= FEEDBACK FORM ================= -->
+
+        <section class="feedback-layout">
+
+            <div class="feedback-form-card">
+
+                <div class="feedback-form-heading">
+
+                    <span class="section-label"
+                        data-en="SHARE YOUR EXPERIENCE"
+                        data-ar="شاركنا تجربتك">
+                        SHARE YOUR EXPERIENCE
+                    </span>
+
+                    <h2 data-en="We'd love to hear from you"
+                        data-ar="يسعدنا سماع رأيك">
+                        We'd love to hear from you
+                    </h2>
+
+                    <p data-en="Answer a few short questions about your experience."
+                        data-ar="أجب عن بعض الأسئلة القصيرة حول تجربتك.">
+                        Answer a few short questions about your experience.
+                    </p>
+
+                </div>
+
+
+                <form id="feedbackForm" novalidate>
+
+
+                    <!-- OVERALL RATING -->
+
+                    <div class="feedback-group">
+
+                        <label class="feedback-label"
+                            data-en="1. How would you rate your overall experience?"
+                            data-ar="1. كيف تقيّم تجربتك بشكل عام؟">
+                            1. How would you rate your overall experience?
+                        </label>
+
+                        <div class="rating-stars"
+                            id="ratingStars"
+                            role="group"
+                            aria-label="Overall experience rating">
+
+                            <button type="button" class="star-btn"
+                                data-rating="1"
+                                aria-label="1 star"
+                                aria-pressed="false">★</button>
+
+                            <button type="button" class="star-btn"
+                                data-rating="2"
+                                aria-label="2 stars"
+                                aria-pressed="false">★</button>
+
+                            <button type="button" class="star-btn"
+                                data-rating="3"
+                                aria-label="3 stars"
+                                aria-pressed="false">★</button>
+
+                            <button type="button" class="star-btn"
+                                data-rating="4"
+                                aria-label="4 stars"
+                                aria-pressed="false">★</button>
+
+                            <button type="button" class="star-btn"
+                                data-rating="5"
+                                aria-label="5 stars"
+                                aria-pressed="false">★</button>
+
+                        </div>
+
+                        <p class="rating-description"
+                            id="ratingDescription"
+                            data-en="Select your rating"
+                            data-ar="اختر تقييمك">
+                            Select your rating
+                        </p>
+
+                    </div>
+
+
+                    <!-- EASE OF USE -->
+
+                    <div class="feedback-group">
+
+                        <label for="easeRating"
+                            class="feedback-label"
+                            data-en="2. How easy was Mindova to use?"
+                            data-ar="2. ما مدى سهولة استخدام Mindova؟">
+                            2. How easy was Mindova to use?
+                        </label>
+
+                        <select id="easeRating" required>
+
+                            <option value=""
+                                data-en="Choose an option"
+                                data-ar="اختر إجابة">
+                                Choose an option
+                            </option>
+
+                            <option value="Very Easy"
+                                data-en="Very easy"
+                                data-ar="سهل جدًا">
+                                Very easy
+                            </option>
+
+                            <option value="Easy"
+                                data-en="Easy"
+                                data-ar="سهل">
+                                Easy
+                            </option>
+
+                            <option value="Neutral"
+                                data-en="Neither easy nor difficult"
+                                data-ar="متوسط">
+                                Neither easy nor difficult
+                            </option>
+
+                            <option value="Difficult"
+                                data-en="Difficult"
+                                data-ar="صعب">
+                                Difficult
+                            </option>
+
+                            <option value="Very Difficult"
+                                data-en="Very difficult"
+                                data-ar="صعب جدًا">
+                                Very difficult
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- FAVORITE PAGE -->
+
+                    <div class="feedback-group">
+
+                        <label for="favoritePage"
+                            class="feedback-label"
+                            data-en="3. Which page did you find most useful?"
+                            data-ar="3. ما الصفحة الأكثر فائدة بالنسبة لك؟">
+                            3. Which page did you find most useful?
+                        </label>
+
+                        <select id="favoritePage" required>
+
+                            <option value=""
+                                data-en="Select a page"
+                                data-ar="اختر صفحة">
+                                Select a page
+                            </option>
+
+                            <option value="Home"
+                                data-en="Home"
+                                data-ar="الرئيسية">
+                                Home
+                            </option>
+
+                            <option value="Study Planner"
+                                data-en="Study Planner"
+                                data-ar="منظم المذاكرة">
+                                Study Planner
+                            </option>
+
+                            <option value="Study Tips"
+                                data-en="Study Tips"
+                                data-ar="نصائح دراسية">
+                                Study Tips
+                            </option>
+
+                            <option value="Study Tools"
+                                data-en="Study Tools"
+                                data-ar="أدوات الدراسة">
+                                Study Tools
+                            </option>
+
+                            <option value="Feedback"
+                                data-en="Feedback"
+                                data-ar="التقييم">
+                                Feedback
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- FEEDBACK MESSAGE -->
+
+                    <div class="feedback-group">
+
+                        <label for="userFeedback"
+                            class="feedback-label"
+                            data-en="4. What did you like or what should we improve?"
+                            data-ar="4. ما الذي أعجبك، وما الذي تقترح تحسينه؟">
+                            4. What did you like or what should we improve?
+                        </label>
+
+                        <textarea
+                            id="userFeedback"
+                            rows="5"
+                            maxlength="1000"
+                            placeholder="Share your thoughts and suggestions..."
+                            data-placeholder-en="Share your thoughts and suggestions..."
+                            data-placeholder-ar="اكتب رأيك واقتراحاتك هنا..."
+                        ></textarea>
+
+                    </div>
+
+
+                    <!-- FORM MESSAGE -->
+
+                    <p class="feedback-form-message"
+                        id="feedbackFormMessage"
+                        role="status"
+                        aria-live="polite">
+                    </p>
+
+
+                    <!-- SUBMIT -->
+
+                    <button type="submit"
+                        class="btn btn-primary feedback-submit-btn"
+                        id="submitFeedback"
+                        data-en="Submit Feedback"
+                        data-ar="إرسال التقييم">
+                        Submit Feedback
+                    </button>
+
+
+                    <p class="feedback-privacy"
+                        data-en="Your feedback is stored locally in this browser in this demo."
+                        data-ar="في هذه النسخة التجريبية، يتم حفظ رأيك محليًا في هذا المتصفح فقط.">
+                        Your feedback is stored locally in this browser
+                        in this demo.
+                    </p>
+
+                </form>
+
+
+                <!-- SUCCESS MESSAGE -->
+
+                <div class="feedback-success"
+                    id="feedbackSuccess"
+                    hidden>
+
+                    <div class="success-icon">✓</div>
+
+                    <h2 data-en="Thank you for your feedback!"
+                        data-ar="شكرًا لمشاركة رأيك!">
+                        Thank you for your feedback!
+                    </h2>
+
+                    <p data-en="Your opinion helps us improve Mindova and create a better study experience."
+                        data-ar="رأيك بيساعدنا نطوّر Mindova ونقدم تجربة دراسية أفضل.">
+                        Your opinion helps us improve Mindova
+                        and create a better study experience.
+                    </p>
+
+                    <button class="btn btn-primary"
+                        id="submitAnother"
+                        type="button"
+                        data-en="Submit Another Response"
+                        data-ar="إرسال تقييم آخر">
+                        Submit Another Response
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- SIDE INFORMATION -->
+
+            <aside class="feedback-side">
+
+                <div class="feedback-side-card">
+
+                    <div class="side-icon">✦</div>
+
+                    <h3 data-en="Why your feedback matters"
+                        data-ar="لماذا رأيك مهم؟">
+                        Why your feedback matters
+                    </h3>
+
+                    <p data-en="Good user experiences are built by listening to real users."
+                        data-ar="تجارب الاستخدام الجيدة تبدأ بالاستماع للمستخدمين الحقيقيين.">
+                        Good user experiences are built by listening
+                        to real users.
+                    </p>
+
+                    <div class="feedback-benefit">
+
+                        <span>01</span>
+
+                        <div>
+                            <strong data-en="Understand user needs"
+                                data-ar="فهم احتياجات المستخدم">
+                                Understand user needs
+                            </strong>
+
+                            <p data-en="Discover what students really need."
+                                data-ar="اكتشف ما يحتاجه الطلاب فعلًا.">
+                                Discover what students really need.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="feedback-benefit">
+
+                        <span>02</span>
+
+                        <div>
+                            <strong data-en="Find usability problems"
+                                data-ar="اكتشاف مشاكل الاستخدام">
+                                Find usability problems
+                            </strong>
+
+                            <p data-en="Identify confusing or difficult features."
+                                data-ar="حدد العناصر المربكة أو صعبة الاستخدام.">
+                                Identify confusing or difficult features.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="feedback-benefit">
+
+                        <span>03</span>
+
+                        <div>
+                            <strong data-en="Improve the experience"
+                                data-ar="تحسين التجربة">
+                                Improve the experience
+                            </strong>
+
+                            <p data-en="Turn feedback into meaningful changes."
+                                data-ar="حوّل الآراء إلى تحسينات فعلية.">
+                                Turn feedback into meaningful changes.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="feedback-side-note">
+
+                    <span>♡</span>
+
+                    <p data-en="Every opinion helps us take one step closer to a better learning experience."
+                        data-ar="كل رأي بيساعدنا نقترب خطوة من تجربة تعليمية أفضل.">
+                        Every opinion helps us take one step closer
+                        to a better learning experience.
+                    </p>
+
+                </div>
+
+            </aside>
+
+        </section>
+
+
+        <!-- ================= BOTTOM CTA ================= -->
+
+        <section class="feedback-bottom">
+
+            <h2 data-en="Keep growing with Mindova."
+                data-ar="استمر في التطور مع Mindova.">
+                Keep growing with Mindova.
+            </h2>
+
+            <p data-en="Go back to your study space and keep working towards your goals."
+                data-ar="ارجع لمساحتك الدراسية واستمر في العمل نحو أهدافك.">
+                Go back to your study space and keep working
+                towards your goals.
+            </p>
+
+            <a href="index.html" class="btn btn-primary"
+                data-en="Back to Home"
+                data-ar="العودة للرئيسية">
+                Back to Home
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo footer-logo">
+                <span class="logo-icon">M</span>
+                <span>mindova</span>
+            </a>
+
+            <p data-en="Helping students build better study habits."
+                data-ar="نساعد الطلاب على بناء عادات دراسية أفضل.">
+                Helping students build better study habits.
+            </p>
+
+            <div class="footer-bottom">
+
+                <span>
+                    © <span id="currentYear"></span> Mindova.
+                    <span data-en="All rights reserved."
+                        data-ar="جميع الحقوق محفوظة.">
+                        All rights reserved.
+                    </span>
+                </span>
+
+                <a href="feedback.html"
+                    data-en="Share your feedback"
+                    data-ar="شاركنا رأيك">
+                    Share your feedback
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

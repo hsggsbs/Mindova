@@ -1,0 +1,484 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Plan your study tasks, manage deadlines, and track your progress with Mindova.">
+
+    <title>Study Planner | Mindova</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
+    <script src="js/main.js" defer></script>
+    <script src="js/planner.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">M</span>
+                <span>mindova</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li>
+                    <a href="index.html" class="nav-link"
+                        data-en="Home" data-ar="الرئيسية">Home</a>
+                </li>
+
+                <li>
+                    <a href="planner.html" class="nav-link active"
+                        data-en="Study Planner" data-ar="منظم المذاكرة">
+                        Study Planner
+                    </a>
+                </li>
+
+                <li>
+                    <a href="tips.html" class="nav-link"
+                        data-en="Study Tips" data-ar="نصائح دراسية">
+                        Study Tips
+                    </a>
+                </li>
+
+                <li>
+                    <a href="tools.html" class="nav-link"
+                        data-en="Study Tools" data-ar="أدوات الدراسة">
+                        Study Tools
+                    </a>
+                </li>
+
+                <li>
+                    <a href="feedback.html" class="nav-link"
+                        data-en="Feedback" data-ar="شاركنا رأيك">
+                        Feedback
+                    </a>
+                </li>
+
+            </ul>
+
+            <button class="language-toggle" id="languageToggle"
+                type="button">
+                العربية
+            </button>
+
+        </nav>
+    </header>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="planner-page container">
+
+        <!-- PAGE INTRO -->
+
+        <section class="planner-intro">
+
+            <span class="section-label"
+                data-en="YOUR PERSONAL STUDY SPACE"
+                data-ar="مساحتك الدراسية الخاصة">
+                YOUR PERSONAL STUDY SPACE
+            </span>
+
+            <h1 data-en="Plan your study day."
+                data-ar="نظّم يومك الدراسي.">
+                Plan your study day.
+            </h1>
+
+            <p data-en="Stay organized, complete your tasks, and keep moving towards your goals."
+                data-ar="حافظ على تنظيمك، وأنجز مهامك، واستمر في التقدم نحو أهدافك.">
+                Stay organized, complete your tasks, and keep moving
+                towards your goals.
+            </p>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+
+        <section class="stats-grid" aria-label="Study statistics">
+
+            <article class="stat-card">
+
+                <div class="stat-icon total-icon">▤</div>
+
+                <div>
+                    <p data-en="Total Tasks" data-ar="إجمالي المهام">
+                        Total Tasks
+                    </p>
+
+                    <strong id="totalTasks">0</strong>
+                </div>
+
+            </article>
+
+
+            <article class="stat-card">
+
+                <div class="stat-icon completed-icon">✓</div>
+
+                <div>
+                    <p data-en="Completed" data-ar="المهام المنجزة">
+                        Completed
+                    </p>
+
+                    <strong id="completedTasks">0</strong>
+                </div>
+
+            </article>
+
+
+            <article class="stat-card">
+
+                <div class="stat-icon pending-icon">◷</div>
+
+                <div>
+                    <p data-en="Remaining" data-ar="المهام المتبقية">
+                        Remaining
+                    </p>
+
+                    <strong id="remainingTasks">0</strong>
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- PLANNER CONTENT -->
+
+        <section class="planner-content">
+
+            <!-- ADD TASK FORM -->
+
+            <div class="planner-card add-task-card">
+
+                <div class="card-heading">
+
+                    <div>
+                        <span class="section-label"
+                            data-en="GET ORGANIZED"
+                            data-ar="ابدأ التنظيم">
+                            GET ORGANIZED
+                        </span>
+
+                        <h2 data-en="Add a new task"
+                            data-ar="أضف مهمة جديدة">
+                            Add a new task
+                        </h2>
+                    </div>
+
+                    <span class="add-task-icon">＋</span>
+
+                </div>
+
+
+                <form id="taskForm">
+
+                    <div class="form-group">
+
+                        <label for="taskTitle"
+                            data-en="Task name"
+                            data-ar="اسم المهمة">
+                            Task name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="taskTitle"
+                            placeholder="e.g. Study Mathematics"
+                            data-placeholder-en="e.g. Study Mathematics"
+                            data-placeholder-ar="مثال: مذاكرة الرياضيات"
+                            required
+                            maxlength="100"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="taskSubject"
+                            data-en="Subject"
+                            data-ar="المادة الدراسية">
+                            Subject
+                        </label>
+
+                        <select id="taskSubject" required>
+
+                            <option value=""
+                                data-en="Select a subject"
+                                data-ar="اختر المادة">
+                                Select a subject
+                            </option>
+
+                            <option value="Mathematics"
+                                data-en="Mathematics"
+                                data-ar="رياضيات">
+                                Mathematics
+                            </option>
+
+                            <option value="Programming"
+                                data-en="Programming"
+                                data-ar="برمجة">
+                                Programming
+                            </option>
+
+                            <option value="Physics"
+                                data-en="Physics"
+                                data-ar="فيزياء">
+                                Physics
+                            </option>
+
+                            <option value="English"
+                                data-en="English"
+                                data-ar="إنجليزي">
+                                English
+                            </option>
+
+                            <option value="Other"
+                                data-en="Other"
+                                data-ar="أخرى">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="taskDate"
+                            data-en="Due date"
+                            data-ar="الموعد النهائي">
+                            Due date
+                        </label>
+
+                        <input
+                            type="date"
+                            id="taskDate"
+                        >
+
+                    </div>
+
+
+                    <button type="submit" class="btn btn-primary add-task-btn">
+
+                        <span>＋</span>
+
+                        <span data-en="Add Task"
+                            data-ar="إضافة المهمة">
+                            Add Task
+                        </span>
+
+                    </button>
+
+                    <p class="form-message" id="formMessage"
+                        role="status" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+
+            <!-- TASK LIST -->
+
+            <div class="planner-card tasks-card">
+
+                <div class="card-heading">
+
+                    <div>
+                        <span class="section-label"
+                            data-en="YOUR CHECKLIST"
+                            data-ar="قائمة مهامك">
+                            YOUR CHECKLIST
+                        </span>
+
+                        <h2 data-en="My Tasks"
+                            data-ar="مهامي">
+                            My Tasks
+                        </h2>
+                    </div>
+
+                    <span class="tasks-count" id="tasksCount">0 tasks</span>
+
+                </div>
+
+
+                <!-- FILTERS -->
+
+                <div class="task-filters">
+
+                    <button class="filter-btn active"
+                        type="button" data-filter="all"
+                        data-en="All" data-ar="الكل">
+                        All
+                    </button>
+
+                    <button class="filter-btn"
+                        type="button" data-filter="active"
+                        data-en="Active" data-ar="غير مكتملة">
+                        Active
+                    </button>
+
+                    <button class="filter-btn"
+                        type="button" data-filter="completed"
+                        data-en="Completed" data-ar="مكتملة">
+                        Completed
+                    </button>
+
+                </div>
+
+
+                <!-- DYNAMIC TASK LIST -->
+
+                <div class="task-list" id="taskList">
+
+                    <div class="empty-state" id="emptyState">
+
+                        <div class="empty-icon">✦</div>
+
+                        <h3 data-en="No tasks yet"
+                            data-ar="لا توجد مهام حتى الآن">
+                            No tasks yet
+                        </h3>
+
+                        <p data-en="Add your first study task and start organizing your day."
+                            data-ar="أضف أول مهمة دراسية وابدأ في تنظيم يومك.">
+                            Add your first study task and start
+                            organizing your day.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROGRESS SECTION -->
+
+        <section class="planner-card progress-section">
+
+            <div class="progress-heading">
+
+                <div>
+                    <span class="section-label"
+                        data-en="YOUR ACHIEVEMENTS"
+                        data-ar="إنجازاتك">
+                        YOUR ACHIEVEMENTS
+                    </span>
+
+                    <h2 data-en="Your study progress"
+                        data-ar="تقدمك الدراسي">
+                        Your study progress
+                    </h2>
+
+                    <p data-en="Every completed task is a step forward."
+                        data-ar="كل مهمة تنجزها هي خطوة للأمام.">
+                        Every completed task is a step forward.
+                    </p>
+                </div>
+
+                <strong class="progress-percentage"
+                    id="progressPercentage">0%</strong>
+
+            </div>
+
+
+            <div class="planner-progress-bar">
+
+                <div class="planner-progress-fill"
+                    id="plannerProgressFill">
+                </div>
+
+            </div>
+
+
+            <div class="progress-footer">
+
+                <span id="progressSummary"
+                    data-en="0 of 0 tasks completed"
+                    data-ar="أنجزت 0 من 0 مهام">
+                    0 of 0 tasks completed
+                </span>
+
+                <span data-en="Keep going! ✦"
+                    data-ar="استمر في التقدم! ✦">
+                    Keep going! ✦
+                </span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo footer-logo">
+                <span class="logo-icon">M</span>
+                <span>mindova</span>
+            </a>
+
+            <p data-en="Helping students build better study habits."
+                data-ar="نساعد الطلاب على بناء عادات دراسية أفضل.">
+                Helping students build better study habits.
+            </p>
+
+            <div class="footer-bottom">
+
+                <span>
+                    © <span id="currentYear"></span> Mindova.
+                    <span data-en="All rights reserved."
+                        data-ar="جميع الحقوق محفوظة.">
+                        All rights reserved.
+                    </span>
+                </span>
+
+                <a href="feedback.html"
+                    data-en="Share your feedback"
+                    data-ar="شاركنا رأيك">
+                    Share your feedback
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
